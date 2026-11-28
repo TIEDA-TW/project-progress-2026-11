@@ -99,6 +99,17 @@ h1, h2, h3, p { margin-top: 0; }
 .small-link { font-size: 12px; white-space: nowrap; }
 .external-links { justify-content: flex-start; gap: 17px; }
 .external-links a { color: #5266af; text-decoration-color: #abb4e2; text-underline-offset: 3px; font-size: 11px; font-weight: 700; }
+.workflow-gallery { margin-top: 15px; padding-top: 12px; border-top: 1px solid rgba(24,39,67,.13); }
+.workflow-gallery summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; cursor: pointer; color: #43516a; font-size: 12px; font-weight: 700; list-style: none; }
+.workflow-gallery summary::-webkit-details-marker { display: none; }
+.workflow-gallery summary::after { content: "+"; width: 22px; height: 22px; display: grid; place-items: center; border: 1px solid #9ca7b7; border-radius: 50%; font-size: 16px; line-height: 1; }
+.workflow-gallery[open] summary::after { content: "−"; }
+.workflow-images { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 11px; margin-top: 13px; }
+.workflow-images figure { min-width: 0; margin: 0; }
+.workflow-images a { display: block; overflow: hidden; background: #eee9dc; border: 1px solid rgba(24,39,67,.12); }
+.workflow-images img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .2s ease; }
+.workflow-images a:hover img { transform: scale(1.025); }
+.workflow-images figcaption { margin-top: 4px; color: #707b8c; font-size: 10px; }
 .closing { display: grid; grid-template-columns: 90px 1fr 1fr; align-items: center; gap: 28px; padding: 32px 35px; margin-bottom: 60px; background: var(--yellow); }
 .closing-mark { width: 75px; height: 75px; display: grid; place-items: center; border: 2px solid var(--ink); border-radius: 50%; font-size: 38px; }
 .closing .eyebrow { color: #69561e; margin-bottom: 3px; }
@@ -185,6 +196,7 @@ h1, h2, h3, p { margin-top: 0; }
   .project-grid { grid-template-columns: 1fr; gap: 15px; }
   .project--video, .project--sim, .project--blocks, .project--stage, .project--passport, .project--certificate, .project--hardware, .project--ar { grid-column: auto; }
   .project-media, .project-media img { min-height: 205px; max-height: 250px; }
+  .workflow-images { grid-template-columns: 1fr; gap: 13px; }
   .project-body { padding: 17px 18px 19px; }
   .project h3 { font-size: 21px; }
   .project-body > p { font-size: 13px; }
