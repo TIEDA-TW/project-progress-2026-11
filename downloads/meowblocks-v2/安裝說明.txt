@@ -1,0 +1,19 @@
+喵積木 MeowBlocks Roblox Studio 外掛
+
+版本：2.0.4
+成品日期：2026-11-20
+檔案：MeowBlocks.rbxmx
+
+安裝方式
+1. 解壓縮下載的 ZIP，找到 MeowBlocks.rbxmx。
+2. 開啟 Roblox Studio 和任一個 Place。
+3. 將 MeowBlocks.rbxmx 拖入 Studio；也可使用 File > Open from File 開啟。
+4. 在 Explorer（物件總覽）中找到喵積木外掛模型，按右鍵選擇「Save as Local Plugin」。
+5. 儲存完成後，在 Studio 上方 Plugins 工具列點選「喵積木」即可開啟。
+
+若第一次寫入腳本時 Studio 顯示 Script Modification 權限提示，確認操作來自喵積木後，選擇 Allow。
+
+版本標示依據
+- 專案 src/Shared/Version.luau 和此成品標示 2.0.4。
+- README 稱產品為 v2。
+- package.json 版本欄仍標示 0.1.0，與外掛內部版本不同。

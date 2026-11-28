@@ -99,6 +99,35 @@ h1, h2, h3, p { margin-top: 0; }
 .small-link { font-size: 12px; white-space: nowrap; }
 .external-links { justify-content: flex-start; gap: 17px; }
 .external-links a { color: #5266af; text-decoration-color: #abb4e2; text-underline-offset: 3px; font-size: 11px; font-weight: 700; }
+.meowblocks-download { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: auto; padding: 13px 14px; border-left: 3px solid #5769c6; background: #eeeff8; }
+.download-version { display: grid; line-height: 1.45; }
+.download-version > span, .download-version small { color: #68738a; font-size: 10px; }
+.download-version strong { font-size: 14px; }
+.download-actions { display: flex; align-items: center; justify-content: end; gap: 12px; flex-wrap: wrap; }
+.download-actions .button { min-height: 38px; padding: 8px 12px; font-size: 11px; white-space: nowrap; }
+.install-content { padding-top: 60px; padding-bottom: 70px; }
+.install-hero { display: grid; grid-template-columns: 1.35fr .65fr; gap: 50px; align-items: center; padding: 24px 0 61px; }
+.install-hero h1 { margin: 0; font-family: var(--display); font-size: clamp(44px, 6vw, 68px); line-height: 1.18; letter-spacing: -.04em; }
+.install-hero h1 span { color: #5769c6; }
+.install-lede { max-width: 570px; margin: 20px 0 23px; color: #55637b; font-size: 16px; }
+.install-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.release-box { padding: 24px; background: #e7e9f5; border-top: 5px solid #5769c6; }
+.release-label { margin-bottom: 0; color: #68738a; font-size: 12px; }
+.release-box > strong { display: block; margin: 2px 0 16px; color: #36498f; font-family: var(--display); font-size: 44px; line-height: 1.25; }
+.release-box dl { display: grid; gap: 8px; margin: 0; }
+.release-box dl > div { display: flex; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid rgba(24,39,67,.14); font-size: 11px; }
+.release-box dt { color: #68738a; }
+.release-box dd { margin: 0; font-weight: 700; text-align: right; }
+.install-section { padding: 45px 0 42px; border-top: 1px solid var(--line); }
+.install-steps { display: grid; gap: 0; padding: 0; margin: 0; list-style: none; counter-reset: install-step; }
+.install-steps li { counter-increment: install-step; display: grid; grid-template-columns: 48px minmax(160px,.75fr) 1.5fr; align-items: center; gap: 17px; padding: 18px 5px; border-bottom: 1px solid var(--line); }
+.install-steps li::before { content: counter(install-step, decimal-leading-zero); color: var(--coral); font-family: var(--display); font-size: 22px; font-weight: 800; }
+.install-steps strong { font-size: 14px; }
+.install-steps span { color: #5b6880; font-size: 13px; }
+.install-note, .version-note { margin-top: 23px; padding: 17px 20px; border-left: 4px solid var(--yellow); background: #f8f1dc; }
+.install-note strong, .version-note strong { font-size: 13px; }
+.install-note p, .version-note p { margin: 4px 0 0; color: #5c5d5c; font-size: 12px; }
+.version-note { border-left-color: #8797dc; background: #e9ebf4; }
 .workflow-gallery { margin-top: 15px; padding-top: 12px; border-top: 1px solid rgba(24,39,67,.13); }
 .workflow-gallery summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; cursor: pointer; color: #43516a; font-size: 12px; font-weight: 700; list-style: none; }
 .workflow-gallery summary::-webkit-details-marker { display: none; }
@@ -200,6 +229,19 @@ h1, h2, h3, p { margin-top: 0; }
   .project-body { padding: 17px 18px 19px; }
   .project h3 { font-size: 21px; }
   .project-body > p { font-size: 13px; }
+  .meowblocks-download { align-items: start; flex-direction: column; }
+  .download-actions { justify-content: start; }
+  .install-content { padding-top: 37px; padding-bottom: 50px; }
+  .install-hero { grid-template-columns: 1fr; gap: 25px; padding: 9px 0 38px; }
+  .install-hero h1 { font-size: clamp(43px, 13vw, 60px); }
+  .install-lede { font-size: 14px; }
+  .release-box { padding: 19px; }
+  .install-section { padding-top: 33px; }
+  .install-steps li { grid-template-columns: 38px 1fr; gap: 5px 11px; padding: 15px 2px; }
+  .install-steps li::before { grid-row: span 2; }
+  .install-steps strong { font-size: 13px; }
+  .install-steps span { font-size: 11px; }
+  .install-note, .version-note { padding: 14px 15px; }
   .closing { grid-template-columns: 56px 1fr; gap: 14px; padding: 22px 18px; margin-bottom: 40px; }
   .closing-mark { width: 50px; height: 50px; font-size: 26px; }
   .closing h2 { font-size: 21px; }

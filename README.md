@@ -6,7 +6,9 @@
 
 - `index.html`：專案進度總覽
 - `stories.html`：五款故事舞台劇遊戲入口
+- `meowblocks-install.html`：喵積木外掛下載與安裝步驟
 - `games/`：報告用的遊戲頁面與相依音檔
+- `downloads/`：喵積木 Roblox Studio 外掛模型與安裝說明
 - `assets/`：報告圖片與插畫
 - `.github/workflows/pages.yml`：推送到 `main` 後發布 GitHub Pages
 
