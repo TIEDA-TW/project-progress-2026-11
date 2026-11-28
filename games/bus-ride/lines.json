@@ -1,0 +1,154 @@
+[
+  {
+    "id": "P9_L01",
+    "text": "I take the bus to go to school every day."
+  },
+  {
+    "id": "P9_L02",
+    "text": "The bus is always full of people in the morning."
+  },
+  {
+    "id": "P9_L03",
+    "text": "There is always no place to sit."
+  },
+  {
+    "id": "P9_L04",
+    "text": "I stand near the door so that it's easy for me to get down."
+  },
+  {
+    "id": "P9_L05",
+    "text": "The traffic is heavy during these hours, lots of stop lights, and the bus driver drives slowly and safely."
+  },
+  {
+    "id": "P9_L06",
+    "text": "Good thing I'm always on time."
+  },
+  {
+    "id": "P9_L07",
+    "text": "I take the bus back from school too."
+  },
+  {
+    "id": "P9_L08",
+    "text": "I get on the bus just outside my school."
+  },
+  {
+    "id": "P9_L09",
+    "text": "Traffic is not so heavy, but still very crowded."
+  },
+  {
+    "id": "P9_L10",
+    "text": "I wish my school were near my house so I could just walk."
+  },
+  {
+    "id": "P9_L11",
+    "text": "I don't like the bus ride."
+  },
+  {
+    "id": "P9_Q2",
+    "text": "Where do I take the bus to? School, or supermarket?"
+  },
+  {
+    "id": "P9_Q2_A",
+    "text": "school"
+  },
+  {
+    "id": "P9_Q2_B",
+    "text": "supermarket"
+  },
+  {
+    "id": "P9_Q5",
+    "text": "The bus is always full of... people, or police?"
+  },
+  {
+    "id": "P9_Q5_A",
+    "text": "people"
+  },
+  {
+    "id": "P9_Q5_B",
+    "text": "police"
+  },
+  {
+    "id": "P9_Q8",
+    "text": "There is always no... place, or purple, to sit?"
+  },
+  {
+    "id": "P9_Q8_A",
+    "text": "place"
+  },
+  {
+    "id": "P9_Q8_B",
+    "text": "purple"
+  },
+  {
+    "id": "P9_Q3",
+    "text": "Traffic is so... healthy, or heavy?"
+  },
+  {
+    "id": "P9_Q3_A",
+    "text": "healthy"
+  },
+  {
+    "id": "P9_Q3_B",
+    "text": "heavy"
+  },
+  {
+    "id": "P9_Q1",
+    "text": "The bus driver drives... safely, or safety?"
+  },
+  {
+    "id": "P9_Q1_A",
+    "text": "safely"
+  },
+  {
+    "id": "P9_Q1_B",
+    "text": "safety"
+  },
+  {
+    "id": "P9_Q4",
+    "text": "I'm always on... taxi, or time?"
+  },
+  {
+    "id": "P9_Q4_A",
+    "text": "taxi"
+  },
+  {
+    "id": "P9_Q4_B",
+    "text": "time"
+  },
+  {
+    "id": "P9_Q7",
+    "text": "I get on the bus... inside, or outside my school?"
+  },
+  {
+    "id": "P9_Q7_A",
+    "text": "inside"
+  },
+  {
+    "id": "P9_Q7_B",
+    "text": "outside"
+  },
+  {
+    "id": "P9_Q6",
+    "text": "I wish my school were near my... house, or horse?"
+  },
+  {
+    "id": "P9_Q6_A",
+    "text": "house"
+  },
+  {
+    "id": "P9_Q6_B",
+    "text": "horse"
+  },
+  {
+    "id": "P9_OK1",
+    "text": "Great job!"
+  },
+  {
+    "id": "P9_OK2",
+    "text": "Well done!"
+  },
+  {
+    "id": "P9_OK3",
+    "text": "Next stop: you got it!"
+  }
+]

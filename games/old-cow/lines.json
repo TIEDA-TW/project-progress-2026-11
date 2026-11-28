@@ -1,0 +1,102 @@
+[
+  {
+    "id": "P4_L01",
+    "text": "An old cow, all black and white, she stays in barn all day and night."
+  },
+  {
+    "id": "P4_L02",
+    "text": "She gives me milk with all her might, for me to drink and makes me bright."
+  },
+  {
+    "id": "P4_L03",
+    "text": "She's old but strong, still works all day long."
+  },
+  {
+    "id": "P4_L04",
+    "text": "She stays among the meadow grass but not for long."
+  },
+  {
+    "id": "P4_L05",
+    "text": "Whenever she passes the meadow grass, my old cow never lets it pass."
+  },
+  {
+    "id": "P4_L06",
+    "text": "Though old, but loyal, hope she would last, an old friend of mine, no one has."
+  },
+  {
+    "id": "P4_Q1",
+    "text": "What color is the old cow? Black and blue, brown and white, or black and white?"
+  },
+  {
+    "id": "P4_Q1_A",
+    "text": "black and blue"
+  },
+  {
+    "id": "P4_Q1_B",
+    "text": "brown and white"
+  },
+  {
+    "id": "P4_Q1_C",
+    "text": "black and white"
+  },
+  {
+    "id": "P4_Q2",
+    "text": "Where does the old cow stay? Park, barn, or grocery?"
+  },
+  {
+    "id": "P4_Q2_A",
+    "text": "park"
+  },
+  {
+    "id": "P4_Q2_B",
+    "text": "barn"
+  },
+  {
+    "id": "P4_Q2_C",
+    "text": "grocery"
+  },
+  {
+    "id": "P4_Q3",
+    "text": "What can the old cow give? Milk, water, or juice?"
+  },
+  {
+    "id": "P4_Q3_A",
+    "text": "milk"
+  },
+  {
+    "id": "P4_Q3_B",
+    "text": "water"
+  },
+  {
+    "id": "P4_Q3_C",
+    "text": "juice"
+  },
+  {
+    "id": "P4_Q4",
+    "text": "What is my old friend? An old cat, an old dog, or an old cow?"
+  },
+  {
+    "id": "P4_Q4_A",
+    "text": "an old cat."
+  },
+  {
+    "id": "P4_Q4_B",
+    "text": "an old dog."
+  },
+  {
+    "id": "P4_Q4_C",
+    "text": "an old cow."
+  },
+  {
+    "id": "P4_OK1",
+    "text": "Great job!"
+  },
+  {
+    "id": "P4_OK2",
+    "text": "Well done!"
+  },
+  {
+    "id": "P4_OK3",
+    "text": "You got it!"
+  }
+]

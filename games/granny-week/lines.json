@@ -1,0 +1,234 @@
+[
+  {
+    "id": "P5_L01",
+    "text": "It's a summer day."
+  },
+  {
+    "id": "P5_L02",
+    "text": "Granny goes out every day."
+  },
+  {
+    "id": "P5_L03",
+    "text": "On Mondays, she buys flowers in the market."
+  },
+  {
+    "id": "P5_L04",
+    "text": "She puts the flowers in the vase."
+  },
+  {
+    "id": "P5_L05",
+    "text": "On Tuesdays, she buys stamps in the post office."
+  },
+  {
+    "id": "P5_L06",
+    "text": "She writes a letter to her brother."
+  },
+  {
+    "id": "P5_L07",
+    "text": "On Wednesdays, she eats at a restaurant."
+  },
+  {
+    "id": "P5_L08",
+    "text": "She likes shrimp and stew."
+  },
+  {
+    "id": "P5_L09",
+    "text": "On Thursdays, she deposits money in the bank, since she has extra money."
+  },
+  {
+    "id": "P5_L10",
+    "text": "On Fridays, she borrows books at the library."
+  },
+  {
+    "id": "P5_L11",
+    "text": "She loves to read books before going to bed."
+  },
+  {
+    "id": "P5_L12",
+    "text": "On Saturdays, she buys bread at the bakery."
+  },
+  {
+    "id": "P5_L13",
+    "text": "She enjoys having bread in the morning."
+  },
+  {
+    "id": "P5_L14",
+    "text": "On Sundays, she stays home and rests."
+  },
+  {
+    "id": "P5_C01",
+    "text": "Granny! Granny! Where did she go?"
+  },
+  {
+    "id": "P5_C02",
+    "text": "She went to the bakery to buy some bread."
+  },
+  {
+    "id": "P5_C03",
+    "text": "She went to the bank to get some money."
+  },
+  {
+    "id": "P5_C04",
+    "text": "She went to the library to borrow some books."
+  },
+  {
+    "id": "P5_C05",
+    "text": "She went to the mall to buy a hat."
+  },
+  {
+    "id": "P5_C06",
+    "text": "She went to the park to walk her dog."
+  },
+  {
+    "id": "P5_C07",
+    "text": "She went to the restaurant to eat some stew."
+  },
+  {
+    "id": "P5_C08",
+    "text": "She went to the supermarket to buy some juice."
+  },
+  {
+    "id": "P5_C09",
+    "text": "Lastly, she went home and got some rest."
+  },
+  {
+    "id": "P5_Q1",
+    "text": "On Mondays, granny buys flowers... in the market, in the post office, or at the library?"
+  },
+  {
+    "id": "P5_Q1_A",
+    "text": "in the market"
+  },
+  {
+    "id": "P5_Q1_B",
+    "text": "in the post office"
+  },
+  {
+    "id": "P5_Q1_C",
+    "text": "at the library"
+  },
+  {
+    "id": "P5_Q2",
+    "text": "Granny puts the flowers... in the bank, in the vase, or at the bakery?"
+  },
+  {
+    "id": "P5_Q2_A",
+    "text": "in the bank"
+  },
+  {
+    "id": "P5_Q2_B",
+    "text": "in the vase"
+  },
+  {
+    "id": "P5_Q2_C",
+    "text": "at the bakery"
+  },
+  {
+    "id": "P5_Q3",
+    "text": "On Wednesdays, granny eats some food... at the library, in the bank, or at a restaurant?"
+  },
+  {
+    "id": "P5_Q3_A",
+    "text": "at the library"
+  },
+  {
+    "id": "P5_Q3_B",
+    "text": "in the bank"
+  },
+  {
+    "id": "P5_Q3_C",
+    "text": "at a restaurant"
+  },
+  {
+    "id": "P5_Q4",
+    "text": "Granny likes to eat... stamps, shrimp and stew, or flowers?"
+  },
+  {
+    "id": "P5_Q4_A",
+    "text": "stamps"
+  },
+  {
+    "id": "P5_Q4_B",
+    "text": "shrimp and stew"
+  },
+  {
+    "id": "P5_Q4_C",
+    "text": "flowers"
+  },
+  {
+    "id": "P5_Q5",
+    "text": "On Fridays, she borrows some books... at the library, at the bakery, or in the market?"
+  },
+  {
+    "id": "P5_Q5_A",
+    "text": "at the library"
+  },
+  {
+    "id": "P5_Q5_B",
+    "text": "at the bakery"
+  },
+  {
+    "id": "P5_Q5_C",
+    "text": "in the market"
+  },
+  {
+    "id": "P5_Q6",
+    "text": "On Saturdays, granny buys bread... in the post office, in the bank, or at the bakery?"
+  },
+  {
+    "id": "P5_Q6_A",
+    "text": "in the post office"
+  },
+  {
+    "id": "P5_Q6_B",
+    "text": "in the bank"
+  },
+  {
+    "id": "P5_Q6_C",
+    "text": "at the bakery"
+  },
+  {
+    "id": "P5_Q7",
+    "text": "Granny enjoys some bread... before going to bed, in the morning, or in the vase?"
+  },
+  {
+    "id": "P5_Q7_A",
+    "text": "before going to bed"
+  },
+  {
+    "id": "P5_Q7_B",
+    "text": "in the morning"
+  },
+  {
+    "id": "P5_Q7_C",
+    "text": "in the vase"
+  },
+  {
+    "id": "P5_Q8",
+    "text": "On Sundays, she stays... in the bank, at the library, or home and rests?"
+  },
+  {
+    "id": "P5_Q8_A",
+    "text": "in the bank"
+  },
+  {
+    "id": "P5_Q8_B",
+    "text": "at the library"
+  },
+  {
+    "id": "P5_Q8_C",
+    "text": "home and rests"
+  },
+  {
+    "id": "P5_OK1",
+    "text": "Great job!"
+  },
+  {
+    "id": "P5_OK2",
+    "text": "Well done!"
+  },
+  {
+    "id": "P5_OK3",
+    "text": "You got it!"
+  }
+]

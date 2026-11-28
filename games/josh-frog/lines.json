@@ -1,0 +1,102 @@
+[
+  {
+    "id": "P1_L01",
+    "text": "Josh has a frog."
+  },
+  {
+    "id": "P1_L02",
+    "text": "It is green."
+  },
+  {
+    "id": "P1_L03",
+    "text": "It can jump."
+  },
+  {
+    "id": "P1_L04",
+    "text": "It croaks."
+  },
+  {
+    "id": "P1_L05",
+    "text": "It can live on land and in water."
+  },
+  {
+    "id": "P1_L06",
+    "text": "It likes to play in the pond."
+  },
+  {
+    "id": "P1_Q1",
+    "text": "What does Josh have? Rabbit, frog, or dog?"
+  },
+  {
+    "id": "P1_Q1_A",
+    "text": "rabbit"
+  },
+  {
+    "id": "P1_Q1_B",
+    "text": "frog"
+  },
+  {
+    "id": "P1_Q1_C",
+    "text": "dog"
+  },
+  {
+    "id": "P1_Q3",
+    "text": "What color is it? Green, blue, or orange?"
+  },
+  {
+    "id": "P1_Q3_A",
+    "text": "green"
+  },
+  {
+    "id": "P1_Q3_B",
+    "text": "blue"
+  },
+  {
+    "id": "P1_Q3_C",
+    "text": "orange"
+  },
+  {
+    "id": "P1_Q2",
+    "text": "What can the frog do? Climb, swim, or jump?"
+  },
+  {
+    "id": "P1_Q2_A",
+    "text": "climb"
+  },
+  {
+    "id": "P1_Q2_B",
+    "text": "swim"
+  },
+  {
+    "id": "P1_Q2_C",
+    "text": "jump"
+  },
+  {
+    "id": "P1_Q4",
+    "text": "Where does it like to play? Park, pond, or tree?"
+  },
+  {
+    "id": "P1_Q4_A",
+    "text": "park"
+  },
+  {
+    "id": "P1_Q4_B",
+    "text": "pond"
+  },
+  {
+    "id": "P1_Q4_C",
+    "text": "tree"
+  },
+  {
+    "id": "P1_OK1",
+    "text": "Great job!"
+  },
+  {
+    "id": "P1_OK2",
+    "text": "Well done!"
+  },
+  {
+    "id": "P1_OK3",
+    "text": "You got it!"
+  }
+]
