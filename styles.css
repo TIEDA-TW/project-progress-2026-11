@@ -68,6 +68,7 @@ h1, h2, h3, p { margin-top: 0; }
 .project--stage { grid-column: span 7; --project-accent: #aa4950; }
 .project--passport, .project--certificate { grid-column: span 6; --project-accent: #7160b8; }
 .project--certificate { --project-accent: #94752d; }
+.project--scratchjr { grid-column: span 6; --project-accent: #d86c26; }
 .project--hardware { grid-column: span 5; --project-accent: #bc6330; }
 .project--ar { grid-column: span 7; --project-accent: #39846e; }
 .project-media { min-height: 220px; position: relative; display: grid; place-items: center; overflow: hidden; background: var(--paper-deep); }
@@ -79,6 +80,8 @@ h1, h2, h3, p { margin-top: 0; }
 .media-passport img { width: 116px; min-height: 0; height: auto; border-radius: 25px; box-shadow: 0 12px 24px rgba(24,24,60,.25); }
 .media-certificate { background: #ebe5d0; }
 .media-certificate img { width: min(77%, 380px); min-height: 0; height: auto; max-height: 235px; }
+.media-scratchjr { background: #fff2d5; }
+.media-scratchjr img { object-position: center 30%; }
 .media-hardware { background: #ebe9e2; }
 .media-hardware img { object-fit: contain; mix-blend-mode: multiply; }
 .media-stage { background: #312640; }
@@ -191,7 +194,7 @@ h1, h2, h3, p { margin-top: 0; }
   .quick-note { grid-column: 1 / -1; padding: 10px 0 0; border-left: 0; border-top: 1px solid rgba(255,255,255,.25); }
   .project--video, .project--stage, .project--ar { grid-column: span 7; }
   .project--sim, .project--blocks, .project--hardware { grid-column: span 5; }
-  .project--passport, .project--certificate { grid-column: span 6; }
+  .project--passport, .project--certificate, .project--scratchjr { grid-column: span 6; }
   .project-media, .project-media img { min-height: 190px; }
   .story-hero { grid-template-columns: 1fr .78fr; gap: 25px; }
   .story-hero-art { height: 250px; }
@@ -223,7 +226,7 @@ h1, h2, h3, p { margin-top: 0; }
   .section-heading { display: block; margin-bottom: 23px; }
   .section-heading > p { margin-top: 10px; font-size: 12px; }
   .project-grid { grid-template-columns: 1fr; gap: 15px; }
-  .project--video, .project--sim, .project--blocks, .project--stage, .project--passport, .project--certificate, .project--hardware, .project--ar { grid-column: auto; }
+  .project--video, .project--sim, .project--blocks, .project--stage, .project--passport, .project--certificate, .project--scratchjr, .project--hardware, .project--ar { grid-column: auto; }
   .project-media, .project-media img { min-height: 205px; max-height: 250px; }
   .workflow-images { grid-template-columns: 1fr; gap: 13px; }
   .project-body { padding: 17px 18px 19px; }
